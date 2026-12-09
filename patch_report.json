@@ -1,0 +1,11 @@
+{
+  "source": "D:\\Jogos Sendo Desenvolvidos\\Projeto The Gate\\350020",
+  "destination": "D:\\Jogos Sendo Desenvolvidos\\Projeto The Gate\\Gate_Phase41\\Working_Client",
+  "original_sha256": "a4df323fa700334cb9eeb9095cc7c68d33fe16aa528e25c9a44134be82b4a2d0",
+  "patched_sha256": "90845f8e0948e902908bf356d6c27bf05d2dbd79d0f061837e3521cbfe029acf",
+  "update_offset": 1796145,
+  "update_url": "http://127.0.0.1:18080/steam/client_info.php?x",
+  "offset": 1786673,
+  "old": "http://173.193.181.109",
+  "new": "http://127.0.0.1:18080"
+}
