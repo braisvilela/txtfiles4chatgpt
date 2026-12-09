@@ -1,0 +1,8 @@
+﻿
+LocalAddress LocalPort RemoteAddress RemotePort       State
+------------ --------- ------------- ----------       -----
+0.0.0.0          58103 0.0.0.0                0       Bound
+127.0.0.1        58103 127.0.0.1          58102 Established
+127.0.0.1        58102 127.0.0.1          58103 Established
+
+

@@ -1,0 +1,25 @@
+{
+  "source": "D:\\Jogos Sendo Desenvolvidos\\Projeto The Gate\\350020",
+  "destination": "D:\\Jogos Sendo Desenvolvidos\\Projeto The Gate\\Gate_Phase43\\Working_Client",
+  "original_sha256": "a4df323fa700334cb9eeb9095cc7c68d33fe16aa528e25c9a44134be82b4a2d0",
+  "patched_sha256": "81debd0997850c995a68a421052ff7e0e4d96330ce65c6452e2354e3d7c66224",
+  "auth_offset": 749993,
+  "runtime_offsets": {
+    "/client/steam/user/authorize": 835840,
+    "/client/steam/user/refresh": 836685
+  },
+  "asset_ip_hits": [
+    {
+      "file": "The Gate_Data\\mainData",
+      "encoding": "ascii",
+      "first_offset": 1275051,
+      "count": 1
+    }
+  ],
+  "effective_auth_url": "http://127.0.0.1:18080/client/steam/user/authorize",
+  "update_offset": 1796145,
+  "update_url": "http://127.0.0.1:18080/steam/client_info.php?x",
+  "offset": 1786673,
+  "old": "http://173.193.181.109",
+  "new": "http://127.0.0.1:18080"
+}
